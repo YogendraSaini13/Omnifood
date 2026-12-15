@@ -1,0 +1,231 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: "lato","Arial",sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: #1c1c1c;
+    text-rendering: optimizeLegibility;
+    background-color: #fff;
+}
+.row{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+header{
+    background-image: linear-gradient(rgba(0, 0, 0,0.7),rgba(0, 0, 0,0.7)), url("img/hero.webp");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+h1,h2,h3{
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+h1{
+    margin-top: 0;
+    color: #fff;
+    font-size: 240%;
+    word-spacing: 3px;
+}
+h2{
+    font-size: 180%;
+    margin-bottom: 30px;
+    text-align: center;
+}
+h2::after{
+    content: " ";
+    display: block;
+    height: 2px;
+    width: 100px;
+    background-color: #eb9c00;
+    margin: 0px auto;
+    margin-top: 30px;
+}
+h3{
+    font-size: 110%;
+    margin-bottom: 15px;
+}
+.header-text{
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    transform: translate(0,-50%);
+}
+.btn:link,
+.btn:visited{
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: background-color 0.6s, border 0.6s, color 0.6s;
+}
+.btn-full:link,
+.btn-full:visited{
+    background-color: #eb9c00;
+    border: 1px solid #eb9c00;
+    margin-right: 10px;
+    color: #fff;
+}
+.btn-border:link,
+.btn-border:visited{
+    border: 1px solid #eb9c00;
+    color: #eb9c00;
+}
+.btn:hover,
+.btn:active{
+    background-color: #966401;
+}
+.btn-full:hover,
+.btn-full:active{
+    border: 1px solid #966401;
+    border-color: #966401;
+}
+.btn-border:hover,
+.btn-border:active{
+        border: 1px solid #966401;
+        color:#fff
+}
+.logo-white{
+    height: 100px;
+    width: auto;
+    float: left;
+}
+.main-nav{
+    float: right;
+    list-style: none;
+    color: #fff;
+}
+.main-nav li{
+    display: inline-block;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+.main-nav li a:link,
+.main-nav li a:visited{
+    padding: 8px 0;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 90%;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.2s;
+}    
+.main-nav li a:hover,
+.main-nav li a:active{
+    border-bottom: 2px solid #eb9c00;
+}
+section{
+    padding: 80px 0;
+}
+.feature-text{
+    width: 70%;
+    margin-left: 15%;
+    margin-bottom: 20px;
+    line-height: 145%;
+}
+.box{
+    padding: 1%;
+}
+.box p{
+    font-size: 90%;
+    text-align: justify;
+}
+.icon-big{
+    font-size: 300%;
+    display: block;
+    margin-bottom: 20px;
+    color: #eb9c00;
+}
+.section-meals{
+    padding: 0;
+}
+.meal-showcase{
+    list-style: none;
+    width: 100%;
+
+}
+.meal-showcase li{
+    width: 25%;
+    float: left;
+    display: block;
+}
+.meal-photo{
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+.meal-photo img{
+    width: 100%;
+    opacity: 0.7;
+    height: auto;
+    transform: scale(1.15);
+    transition: 0.4s,opacity 0.4s;
+}
+.meal-photo img:hover{
+    transform: scale(1.04);
+    opacity: 1;
+}
+footer{
+    background-color: #2e2e2e;
+    padding: 60px;
+    color: #fff;
+}
+.footer-navs{
+    list-style: none;
+    float: left;
+}
+.social-navs{
+    list-style: none;
+    float: right;
+}
+.footer-navs li a:link,
+.footer-navs li a:visited,
+.social-navs li a:link,
+.social-navs li a:visited{
+    color: #747474;
+    text-decoration: none;
+    transition: color 0.2s;
+}      
+.footer-navs li,
+.social-navs li{
+    display: inline-block;
+    margin-left: 20px;
+}
+.footer-navs li a:hover,
+.footer-navs li a:active{
+    color:#fff
+    
+}
+.ion-social-facebook,
+.ion-social-twitter,
+.ion-social-googleplus,
+.ion-social-instagram{
+    font-size: 180%;
+}
+.ion-social-facebook:hover,
+.ion-social-facebook:active{
+    color: #1877F2;
+}
+.ion-social-twitter:hover,
+.ion-social-twitter:active{
+    color: #1DA1F2 ;
+}
+.ion-social-googleplus:hover,
+.ion-social-googleplus:active{
+    color: #DD4B39;
+}
+.ion-social-instagram:hover,
+.ion-social-instagram:active{
+    color: #d6249f;
+}
+footer p{
+    text-align: center;
+    margin-top: 15px;
+    color: #747474;
+}
